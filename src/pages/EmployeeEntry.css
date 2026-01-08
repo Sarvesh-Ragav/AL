@@ -1,0 +1,213 @@
+.employee-entry {
+  max-width: 800px;
+  margin: 0 auto;
+  min-height: calc(100vh - 200px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-container {
+  width: 100%;
+  background: white;
+  border-radius: 12px;
+  padding: 3rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.step-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 0 0 2rem 0;
+  text-align: center;
+}
+
+.step-subtitle {
+  font-size: 1.2rem;
+  color: #7f8c8d;
+  text-align: center;
+  margin: 0 0 2rem 0;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.large-button {
+  font-size: 1.5rem;
+  font-weight: 600;
+  padding: 1.5rem 2rem;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  min-height: 80px;
+}
+
+.large-button:hover {
+  background-color: #2980b9;
+}
+
+.large-button:active {
+  background-color: #21618c;
+}
+
+.save-button {
+  margin-top: 2rem;
+  background-color: #27ae60;
+}
+
+.save-button:hover {
+  background-color: #229954;
+}
+
+.quantities-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.input-label {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.large-input {
+  font-size: 1.5rem;
+  padding: 1rem;
+  border: 2px solid #bdc3c7;
+  border-radius: 8px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.large-input:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.large-input.error {
+  border-color: #e74c3c;
+}
+
+.helper-text {
+  font-size: 1rem;
+  color: #7f8c8d;
+  margin: 0;
+}
+
+.error-text {
+  font-size: 1rem;
+  color: #e74c3c;
+  margin: 0;
+}
+
+.confirmation-message {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.confirmation-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #27ae60;
+  margin: 0 0 1rem 0;
+}
+
+.confirmation-text {
+  font-size: 1.3rem;
+  color: #7f8c8d;
+  margin: 0 0 2rem 0;
+}
+
+.entries-table-container {
+  margin: 2rem 0;
+  overflow-x: auto;
+}
+
+.entries-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1.2rem;
+}
+
+.entries-table th {
+  background-color: #34495e;
+  color: white;
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+.entries-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.entries-table tr:hover {
+  background-color: #f8f9fa;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.status-pending {
+  background-color: #f39c12;
+  color: white;
+}
+
+.status-approved {
+  background-color: #27ae60;
+  color: white;
+}
+
+.status-rejected {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.no-entries {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #7f8c8d;
+  margin: 2rem 0;
+}
+
+@media (max-width: 768px) {
+  .step-container {
+    padding: 2rem 1.5rem;
+  }
+
+  .step-title {
+    font-size: 1.5rem;
+  }
+
+  .large-button {
+    font-size: 1.2rem;
+    padding: 1.2rem 1.5rem;
+    min-height: 70px;
+  }
+
+  .large-input {
+    font-size: 1.2rem;
+  }
+}
+
